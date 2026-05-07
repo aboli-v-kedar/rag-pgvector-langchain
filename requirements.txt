@@ -1,0 +1,7 @@
+python-dotenv
+streamlit
+psycopg2-binary
+sentence-transformers
+transformers
+torch
+pypdf
